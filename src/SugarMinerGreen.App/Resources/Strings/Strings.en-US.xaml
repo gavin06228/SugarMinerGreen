@@ -1,0 +1,159 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:sys="clr-namespace:System;assembly=mscorlib">
+    <sys:String x:Key="Brand_Name">SugarMiner</sys:String>
+    <sys:String x:Key="Brand_Edition">GREEN</sys:String>
+    <sys:String x:Key="Splash_Preparing">Preparing your Minecraft world...</sys:String>
+    <sys:String x:Key="Splash_Skip">Skip Intro</sys:String>
+
+    <sys:String x:Key="Nav_Play">Play</sys:String>
+    <sys:String x:Key="Nav_Instances">Instances</sys:String>
+    <sys:String x:Key="Nav_News">News</sys:String>
+    <sys:String x:Key="Nav_Mods">Mods</sys:String>
+    <sys:String x:Key="Nav_Settings">Settings</sys:String>
+
+    <sys:String x:Key="Mascot_Title">Boba Mascot Status</sys:String>
+    <sys:String x:Key="Mascot_State_Idle">Idle: Ready for adventure!</sys:String>
+    <sys:String x:Key="Mascot_State_Downloading">Downloading: Sipping game assets...</sys:String>
+    <sys:String x:Key="Mascot_State_Launching">Launching: Waking up Minecraft!</sys:String>
+    <sys:String x:Key="Mascot_State_Crashed">Crashed: Boba spilled! Ready to diagnose.</sys:String>
+    <sys:String x:Key="Mascot_Btn_Idle">Idle</sys:String>
+    <sys:String x:Key="Mascot_Btn_Downloading">Downloading</sys:String>
+    <sys:String x:Key="Mascot_Btn_Launching">Launching</sys:String>
+    <sys:String x:Key="Mascot_Btn_Crashed">Crashed</sys:String>
+
+    <sys:String x:Key="Play_HeroTitle">Welcome to SugarMiner Green</sys:String>
+    <sys:String x:Key="Play_HeroSubtitle">A freshly architected emerald pixel-tech Minecraft launcher. Stage 2 complete: brand UI, splash animation, instant language switching, and persisted wallpaper settings.</sys:String>
+    <sys:String x:Key="Play_MascotPreviewTitle">Mascot State Preview (Stage 2 Live)</sys:String>
+    <sys:String x:Key="Play_MascotPreviewDesc">Click below to test all 4 boba mascot animations live. Starting in Stage 4, real downloads and Minecraft processes will drive these automatically.</sys:String>
+    <sys:String x:Key="Play_StatusCardTitle">Current Launch Readiness (Honest Status)</sys:String>
+    <sys:String x:Key="Play_StatusCardBody">Instance management and Java/hardware detection arrive in Stage 3. Minecraft downloads, loader installation (Vanilla / Fabric / Forge / NeoForge / Forbric), and direct game launch arrive in Stage 4.</sys:String>
+    <sys:String x:Key="Play_GoToSettings">Customize Language &amp; Wallpaper</sys:String>
+    <sys:String x:Key="Play_ReplaySplash">Replay Intro Animation</sys:String>
+    <sys:String x:Key="Play_ActiveSummaryTitle">Active Preferences Summary</sys:String>
+    <sys:String x:Key="Play_Summary_Language">Language</sys:String>
+    <sys:String x:Key="Play_Summary_Performance">Default Performance Mode</sys:String>
+    <sys:String x:Key="Play_Summary_PerformanceValue">Compatibility Mode (Default)</sys:String>
+    <sys:String x:Key="Play_Summary_Database">Settings Database</sys:String>
+
+    <sys:String x:Key="Instances_Title">Game Instances</sys:String>
+    <sys:String x:Key="Instances_Subtitle">Each instance independently manages its Minecraft version, mod loader, Java runtime, mods, and memory.</sys:String>
+    <sys:String x:Key="Instances_StageNoticeTitle">Scheduled for Stage 3</sys:String>
+    <sys:String x:Key="Instances_StageNoticeBody">Stage 3 will implement instance creation, cloning, renaming, deletion, export, and Java/hardware detection (CPU / RAM / GPU / disk) with smart RAM recommendations. Forbric will be gated strictly by verified official GitHub releases.</sys:String>
+
+    <sys:String x:Key="News_Title">Latest News</sys:String>
+    <sys:String x:Key="News_Subtitle">Official Minecraft release updates, mod loader notes, and SugarMiner Green announcements.</sys:String>
+    <sys:String x:Key="News_StageNoticeTitle">Scheduled for Stages 4–5</sys:String>
+    <sys:String x:Key="News_StageNoticeBody">To avoid displaying fake placeholder articles, this page will populate with live official Mojang release notes and launcher update feeds once connected in Stages 4–5.</sys:String>
+
+    <sys:String x:Key="Mods_Title">Mods &amp; Download Center</sys:String>
+    <sys:String x:Key="Mods_Subtitle">Integrates Modrinth and CurseForge for Mods, Shaders, Datapacks, Modpacks, and .mrpack import.</sys:String>
+    <sys:String x:Key="Mods_StageNoticeTitle">Scheduled for Stage 5</sys:String>
+    <sys:String x:Key="Mods_StageNoticeBody">Stage 5 will implement Modrinth and CurseForge integration under official API and attribution rules, a full download queue (pause/resume/cancel/retry), and tiered conflict detection.</sys:String>
+
+    <sys:String x:Key="Settings_Title">Settings</sys:String>
+    <sys:String x:Key="Settings_Subtitle">All changes apply immediately and persist automatically to your local SQLite database.</sys:String>
+    <sys:String x:Key="Settings_LanguageSection">Display Language</sys:String>
+    <sys:String x:Key="Settings_LanguageDesc">Switch instantly between Traditional Chinese (Taiwan, default), Simplified Chinese, and English.</sys:String>
+    <sys:String x:Key="Settings_WallpaperSection">Background Wallpaper</sys:String>
+    <sys:String x:Key="Settings_WallpaperDesc">Choose a built-in Minecraft green pixel-tech backdrop or import a local image.</sys:String>
+    <sys:String x:Key="Settings_BuiltInLabel">Built-in Wallpapers</sys:String>
+    <sys:String x:Key="Settings_CustomLabel">Custom Local Image</sys:String>
+    <sys:String x:Key="Settings_ChooseImage">Choose Local Image...</sys:String>
+    <sys:String x:Key="Settings_UseBuiltIn">Use Built-in Wallpaper</sys:String>
+    <sys:String x:Key="Settings_NoCustomImage">No custom image imported yet</sys:String>
+    <sys:String x:Key="Settings_BlurLabel">Wallpaper Blur</sys:String>
+    <sys:String x:Key="Settings_BrightnessLabel">Wallpaper Brightness</sys:String>
+    <sys:String x:Key="Settings_ResetDefaults">Reset Visual &amp; Language Defaults</sys:String>
+    <sys:String x:Key="Settings_SavedBadge">Saved to SQLite</sys:String>
+    <sys:String x:Key="Settings_StorageSection">Local Storage &amp; App Info</sys:String>
+    <sys:String x:Key="Settings_DataDirLabel">Data Directory</sys:String>
+    <sys:String x:Key="Settings_DbPathLabel">SQLite Database</sys:String>
+    <sys:String x:Key="Settings_PerfModeLabel">Default Performance Mode</sys:String>
+
+    <sys:String x:Key="Wallpaper_EmeraldMatrix_Name">Emerald Matrix</sys:String>
+    <sys:String x:Key="Wallpaper_EmeraldMatrix_Desc">Deep emerald block grid with neon green tech accents</sys:String>
+    <sys:String x:Key="Wallpaper_DeepForest_Name">Deep Forest Pixel</sys:String>
+    <sys:String x:Key="Wallpaper_DeepForest_Desc">Calm pine-green layers with subtle pixel glow</sys:String>
+    <sys:String x:Key="Wallpaper_CreeperCircuit_Name">Creeper Circuit</sys:String>
+    <sys:String x:Key="Wallpaper_CreeperCircuit_Desc">High-contrast dark shadow green with luminous circuit grid</sys:String>
+
+    <!-- Stage 3: Play Summary & Readiness -->
+    <sys:String x:Key="Play_ActiveInstanceTitle">Selected Game Instance</sys:String>
+    <sys:String x:Key="Play_NoInstanceHint">No instances yet. Go to Instances to create your first world.</sys:String>
+    <sys:String x:Key="Play_GoToInstances">Manage Instances</sys:String>
+    <sys:String x:Key="Play_LaunchStage4Notice">Minecraft asset download and direct launch will be enabled in Stage 4 (you can verify Java, hardware, and loader compatibility in Instances now).</sys:String>
+
+    <!-- Stage 3: Instances -->
+    <sys:String x:Key="Instances_CreateBtn">+ New Instance</sys:String>
+    <sys:String x:Key="Instances_EmptyTitle">No Game Instances Yet</sys:String>
+    <sys:String x:Key="Instances_EmptyDesc">Click "+ New Instance" to pick a Minecraft version, loader (Vanilla / Fabric / Forge / NeoForge / Forbric), and isolated memory settings.</sys:String>
+    <sys:String x:Key="Instances_RenameBtn">Rename</sys:String>
+    <sys:String x:Key="Instances_CloneBtn">Clone</sys:String>
+    <sys:String x:Key="Instances_OpenFolderBtn">Open Folder</sys:String>
+    <sys:String x:Key="Instances_ExportBtn">Export (.zip)</sys:String>
+    <sys:String x:Key="Instances_DeleteBtn">Delete</sys:String>
+    <sys:String x:Key="Instances_SaveBtn">Save Instance Settings</sys:String>
+    <sys:String x:Key="Instances_Field_Name">Instance Name</sys:String>
+    <sys:String x:Key="Instances_Field_McVersion">Minecraft Version</sys:String>
+    <sys:String x:Key="Instances_Field_Loader">Mod Loader</sys:String>
+    <sys:String x:Key="Instances_Field_LoaderVersion">Loader Version (Optional, auto-resolved in Stage 4)</sys:String>
+    <sys:String x:Key="Instances_Field_PerfMode">Performance Mode</sys:String>
+    <sys:String x:Key="Instances_Field_Java">Java Runtime</sys:String>
+    <sys:String x:Key="Instances_JavaAutoOption">Auto-select best compatible Java</sys:String>
+    <sys:String x:Key="Instances_Field_AutoMemory">Auto-recommend RAM from hardware</sys:String>
+    <sys:String x:Key="Instances_Field_MinMem">Min Memory (Xms)</sys:String>
+    <sys:String x:Key="Instances_Field_MaxMem">Max Memory (Xmx)</sys:String>
+    <sys:String x:Key="Instances_Field_Notes">Notes</sys:String>
+    <sys:String x:Key="Instances_ForbricCheckTitle">Forbric Official Source Verification</sys:String>
+    <sys:String x:Key="Instances_RefreshForbric">Refresh Official Releases</sys:String>
+    <sys:String x:Key="Instances_BackupSection">Instance Backup &amp; Restore</sys:String>
+    <sys:String x:Key="Instances_BackupFullBtn">Backup Full Instance</sys:String>
+    <sys:String x:Key="Instances_BackupWorldBtn">Backup Worlds Only (saves)</sys:String>
+    <sys:String x:Key="Instances_RestoreBtn">Restore</sys:String>
+    <sys:String x:Key="Instances_DeleteBackupBtn">Delete</sys:String>
+    <sys:String x:Key="Instances_NoBackups">No backups created for this instance yet</sys:String>
+    <sys:String x:Key="Instances_CreateDialogTitle">Create New Game Instance</sys:String>
+    <sys:String x:Key="Instances_ConfirmCreate">Create Instance</sys:String>
+    <sys:String x:Key="Instances_Cancel">Cancel</sys:String>
+
+    <!-- Stage 3: Java & Hardware in Settings -->
+    <sys:String x:Key="Settings_JavaSection">Java Runtime Detection</sys:String>
+    <sys:String x:Key="Settings_JavaDesc">Scans PATH, JAVA_HOME, Windows Registry, and common JDK folders. Official Minecraft metadata takes priority when judging required Java version.</sys:String>
+    <sys:String x:Key="Settings_JavaScanBtn">Rescan Java</sys:String>
+    <sys:String x:Key="Settings_JavaBrowseBtn">Browse javaw.exe...</sys:String>
+    <sys:String x:Key="Settings_JavaRemoveBtn">Remove Custom</sys:String>
+    <sys:String x:Key="Settings_JavaDownloadHintTitle">Java Installation Guidance</sys:String>
+    <sys:String x:Key="Settings_JavaDownloadBtn">Open Adoptium Official Download</sys:String>
+    <sys:String x:Key="Settings_HardwareSection">Hardware Detection &amp; Performance Mode</sys:String>
+    <sys:String x:Key="Settings_HardwareRefreshBtn">Refresh Hardware</sys:String>
+    <sys:String x:Key="Settings_DefaultPerfLabel">Global Default Performance Mode</sys:String>
+    <sys:String x:Key="Perf_Compatibility">Compatibility (Default)</sys:String>
+    <sys:String x:Key="Perf_Balanced">Balanced</sys:String>
+    <sys:String x:Key="Perf_HighPerformance">High Performance</sys:String>
+
+    <!-- Stage 4: Direct Launch, Logs, Crash Diagnosis & Live News -->
+    <sys:String x:Key="Play_OfflineTestLabel">Offline Local Test Username (Does not bypass official auth; Microsoft &amp; LittleSkin login arrive in Stage 5)</sys:String>
+    <sys:String x:Key="Play_LaunchBtn">▶ Launch Minecraft</sys:String>
+    <sys:String x:Key="Play_StopBtn">■ Stop Game</sys:String>
+    <sys:String x:Key="Play_LogTitle">Live Game Log</sys:String>
+    <sys:String x:Key="Play_ClearLogBtn">Clear Log</sys:String>
+    <sys:String x:Key="Play_CrashTitle">Crash Diagnosis</sys:String>
+    <sys:String x:Key="Play_OpenCrashFolderBtn">Open Crash Reports</sys:String>
+    <sys:String x:Key="News_RefreshBtn">Refresh Mojang Feed</sys:String>
+    <sys:String x:Key="News_IncludeSnapshots">Include Snapshots</sys:String>
+
+    <!-- Stage 5: Accounts, Mods/Download Center, Conflicts, Notifications, Updates -->
+    <sys:String x:Key="Play_AccountLabel">Account (DPAPI encrypted tokens; plaintext passwords are never saved)</sys:String>
+    <sys:String x:Key="Play_ManageAccountsBtn">Sign In / Switch Account</sys:String>
+    <sys:String x:Key="Mods_ImportMrpackBtn">Import .mrpack Modpack...</sys:String>
+    <sys:String x:Key="Mods_ScanConflictsBtn">Scan Conflicts</sys:String>
+    <sys:String x:Key="Mods_Tab_Browse">Download Center (Modrinth / CurseForge)</sys:String>
+    <sys:String x:Key="Mods_Tab_Installed">Installed &amp; Conflict Report</sys:String>
+    <sys:String x:Key="Mods_Tab_Queue">Download Queue</sys:String>
+    <sys:String x:Key="Mods_SearchBtn">Search</sys:String>
+    <sys:String x:Key="Notif_Title">Notification History</sys:String>
+    <sys:String x:Key="Notif_DndToggle">Do Not Disturb (logs history, suppresses desktop toasts)</sys:String>
+    <sys:String x:Key="Settings_BackupPolicySection">Auto-Backup Policy &amp; Retention</sys:String>
+    <sys:String x:Key="Settings_ApiAndUpdateSection">Third-Party API Keys &amp; Launcher Updates</sys:String>
+</ResourceDictionary>

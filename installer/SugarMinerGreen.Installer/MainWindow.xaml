@@ -1,0 +1,114 @@
+<Window x:Class="SugarMinerGreen.Installer.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="SugarMiner Green Setup"
+        Icon="Assets/SugarMinerGreen.ico"
+        Width="540"
+        Height="390"
+        ResizeMode="NoResize"
+        WindowStartupLocation="CenterScreen"
+        Background="#06130C">
+    <Border Margin="18"
+            Background="#CC0B2016"
+            BorderBrush="#6622E584"
+            BorderThickness="1"
+            CornerRadius="12"
+            Padding="24">
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="*" />
+                <RowDefinition Height="Auto" />
+            </Grid.RowDefinitions>
+
+            <!-- Header -->
+            <StackPanel Grid.Row="0" Margin="0,0,0,16">
+                <TextBlock x:Name="TitleText"
+                           Text="SugarMiner Green 安裝程式 (v1.0.0)"
+                           FontSize="22"
+                           FontWeight="Bold"
+                           Foreground="#ECFFF5" />
+                <TextBlock x:Name="SubtitleText"
+                           Text="全新深綠像素科技風 Minecraft 啟動器 • 單一正式版本"
+                           FontSize="13"
+                           Foreground="#A7D1BA"
+                           Margin="0,4,0,0" />
+            </StackPanel>
+
+            <!-- Install Options -->
+            <StackPanel Grid.Row="1" x:Name="OptionsPanel">
+                <TextBlock Text="安裝資料夾：" FontSize="12.5" Foreground="#7FA992" Margin="0,0,0,4" />
+                <Grid Margin="0,0,0,12">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="8" />
+                        <ColumnDefinition Width="Auto" />
+                    </Grid.ColumnDefinitions>
+                    <TextBox x:Name="InstallPathBox"
+                             Grid.Column="0"
+                             Background="#CC0D281B"
+                             Foreground="#ECFFF5"
+                             BorderBrush="#6622E584"
+                             Padding="8,7" />
+                    <Button Grid.Column="2"
+                            Content="瀏覽…"
+                            Padding="12,7"
+                            Background="#22194A33"
+                            Foreground="#ECFFF5"
+                            BorderBrush="#6622E584"
+                            Click="OnBrowseClick" />
+                </Grid>
+
+                <CheckBox x:Name="DesktopShortcutCheck"
+                          Content="建立桌面捷徑 (Desktop Shortcut)"
+                          IsChecked="True"
+                          Foreground="#ECFFF5"
+                          Margin="0,0,0,6" />
+                <CheckBox x:Name="StartMenuCheck"
+                          Content="建立開始功能表捷徑 (Start Menu)"
+                          IsChecked="True"
+                          Foreground="#ECFFF5"
+                          Margin="0,0,0,6" />
+                <CheckBox x:Name="LaunchAfterCheck"
+                          Content="安裝完成後立即啟動 SugarMiner Green"
+                          IsChecked="True"
+                          Foreground="#6BFFB4"
+                          Margin="0,0,0,12" />
+
+                <ProgressBar x:Name="ProgressBar"
+                             Minimum="0"
+                             Maximum="100"
+                             Height="8"
+                             Background="#331E523A"
+                             Foreground="#22E584"
+                             BorderThickness="0"
+                             Margin="0,4,0,6" />
+                <TextBlock x:Name="StatusText"
+                           Text="準備安裝……"
+                           FontSize="12.5"
+                           Foreground="#6BFFB4"
+                           TextWrapping="Wrap" />
+            </StackPanel>
+
+            <!-- Actions -->
+            <StackPanel Grid.Row="2" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,14,0,0">
+                <Button x:Name="CancelBtn"
+                        Content="關閉"
+                        Padding="14,8"
+                        Background="#22194A33"
+                        Foreground="#ECFFF5"
+                        BorderBrush="#6622E584"
+                        Margin="0,0,10,0"
+                        Click="OnCloseClick" />
+                <Button x:Name="ActionBtn"
+                        Content="立即安裝"
+                        Padding="18,8"
+                        FontWeight="SemiBold"
+                        Background="#22E584"
+                        Foreground="#04170D"
+                        BorderThickness="0"
+                        Click="OnActionClick" />
+            </StackPanel>
+        </Grid>
+    </Border>
+</Window>

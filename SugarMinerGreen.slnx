@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/SugarMinerGreen.App/SugarMinerGreen.App.csproj" />
+    <Project Path="src/SugarMinerGreen.Core/SugarMinerGreen.Core.csproj" />
+    <Project Path="src/SugarMinerGreen.Infrastructure/SugarMinerGreen.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/SugarMinerGreen.Tests/SugarMinerGreen.Tests.csproj" />
+  </Folder>
+</Solution>
